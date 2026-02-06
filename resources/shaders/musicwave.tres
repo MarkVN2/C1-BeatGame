@@ -1,0 +1,10 @@
+[gd_resource type="ShaderMaterial" format=3 uid="uid://h3jloitgyh72"]
+
+[ext_resource type="Shader" uid="uid://bpy1s333c46je" path="res://resources/shaders/musicwave.gdshader" id="1_gtphn"]
+
+[resource]
+shader = ExtResource("1_gtphn")
+shader_parameter/intensity = 0.0
+shader_parameter/bar_count = 50.0
+shader_parameter/color_top = Color(0, 0.84313726, 0.9254902, 1)
+shader_parameter/color_bottom = Color(0, 0.4627451, 0.9882353, 1)

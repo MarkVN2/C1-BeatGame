@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://03h1gu3dcw0f"
+path="res://.godot/imported/Night Club - Schizophrenic (Official Video) - Night Club (youtube).mp3-f344729b9c2c39c6d120dac06fa9c889.mp3str"
+
+[deps]
+
+source_file="res://resources/music/Night Club - Schizophrenic (Official Video) - Night Club (youtube).mp3"
+dest_files=["res://.godot/imported/Night Club - Schizophrenic (Official Video) - Night Club (youtube).mp3-f344729b9c2c39c6d120dac06fa9c889.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

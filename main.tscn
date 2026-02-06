@@ -1,0 +1,80 @@
+[gd_scene format=3 uid="uid://cpm5narc8ju36"]
+
+[ext_resource type="Script" uid="uid://b3oqvmi4jme4m" path="res://scripts/main.gd" id="1_h2yge"]
+[ext_resource type="AudioStream" uid="uid://hk7fy7pluuvp" path="res://resources/music/DEAD AS DISCO ┃Maniac OST - Christmas Lass (youtube).mp3" id="2_lquwl"]
+[ext_resource type="Material" uid="uid://h3jloitgyh72" path="res://resources/shaders/musicwave.tres" id="3_h2yge"]
+[ext_resource type="Material" uid="uid://bi81ma2svaol8" path="res://resources/shaders/beatcircle.tres" id="4_1bvp3"]
+[ext_resource type="Script" uid="uid://e60r1l52qt85" path="res://scorelabel.gd" id="5_lquwl"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_1bvp3"]
+font_size = 32
+
+[node name="Main" type="Node2D" unique_id=459291961]
+script = ExtResource("1_h2yge")
+bpm = 165.0
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=778395823]
+offset_left = -625.0
+offset_top = -345.0
+offset_right = 528.0
+offset_bottom = 306.0
+color = Color(0, 0, 0, 1)
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=556703167]
+position = Vector2(-46, -23)
+
+[node name="Music" type="AudioStreamPlayer" parent="." unique_id=1471632758]
+stream = ExtResource("2_lquwl")
+volume_db = 11.367
+
+[node name="Timer" type="Timer" parent="." unique_id=876318421]
+
+[node name="AudioWaves" type="Node" parent="." unique_id=28759965]
+
+[node name="AudioWave2" type="ColorRect" parent="AudioWaves" unique_id=47530528]
+material = ExtResource("3_h2yge")
+offset_left = 529.8301
+offset_top = -347.3107
+offset_right = 1177.1459
+offset_bottom = 181.95517
+rotation = 1.5707964
+color = Color(0, 0.6978157, 0.61314946, 1)
+metadata/_edit_lock_ = true
+
+[node name="AudioWave" type="ColorRect" parent="AudioWaves" unique_id=1650170669]
+material = ExtResource("3_h2yge")
+offset_left = -622.0
+offset_top = 301.0
+offset_right = 25.991882
+offset_bottom = 922.9889
+rotation = -1.5707964
+color = Color(0, 0.6978157, 0.61314946, 1)
+metadata/_edit_lock_ = true
+
+[node name="CircleWaves" type="Node" parent="." unique_id=1185049009]
+
+[node name="CircleWave2" type="ColorRect" parent="CircleWaves" unique_id=1876223973]
+material = ExtResource("4_1bvp3")
+offset_left = -113.0
+offset_top = -110.0
+offset_right = 106.0
+offset_bottom = 109.0
+pivot_offset = Vector2(250, 250)
+metadata/_edit_lock_ = true
+
+[node name="CircleWave" type="ColorRect" parent="CircleWaves" unique_id=878434142]
+material = ExtResource("4_1bvp3")
+offset_left = -252.0
+offset_top = -253.0
+offset_right = 248.0
+offset_bottom = 247.0
+pivot_offset = Vector2(250, 250)
+metadata/_edit_lock_ = true
+
+[node name="Label" type="Label" parent="." unique_id=1212864975]
+offset_left = -20.0
+offset_top = -342.0
+offset_right = 28.0
+offset_bottom = -297.0
+label_settings = SubResource("LabelSettings_1bvp3")
+script = ExtResource("5_lquwl")

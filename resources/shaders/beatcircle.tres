@@ -1,0 +1,15 @@
+[gd_resource type="ShaderMaterial" format=3 uid="uid://bi81ma2svaol8"]
+
+[ext_resource type="Shader" uid="uid://dpebma1ifsfx5" path="res://resources/shaders/beatcircle.gdshader" id="1_xp6nw"]
+
+[resource]
+shader = ExtResource("1_xp6nw")
+shader_parameter/base_radius = 0.30000001425
+shader_parameter/reaction_offset = 0.0
+shader_parameter/color_state = 0.0
+shader_parameter/intensity = 0.0
+shader_parameter/segments = 100.0
+shader_parameter/thickness = 0.0400000019
+shader_parameter/hit_color = Color(1, 0.8, 0.2, 1)
+shader_parameter/near_hit_color = Color(1, 1, 1, 1)
+shader_parameter/miss_color = Color(1, 0.1, 0.1, 1)

@@ -1,0 +1,41 @@
+[gd_scene format=3 uid="uid://cpm5narc8ju36"]
+
+[ext_resource type="Script" uid="uid://b3oqvmi4jme4m" path="res://scripts/main.gd" id="1_h2yge"]
+[ext_resource type="AudioStream" uid="uid://03h1gu3dcw0f" path="res://resources/music/Night Club - Schizophrenic (Official Video) - Night Club (youtube).mp3" id="2_1bvp3"]
+[ext_resource type="Material" uid="uid://h3jloitgyh72" path="res://resources/shaders/musicwave.tres" id="3_h2yge"]
+[ext_resource type="Material" uid="uid://bi81ma2svaol8" path="res://resources/shaders/beatcircle.tres" id="4_1bvp3"]
+
+[node name="Main" type="Node2D" unique_id=459291961]
+script = ExtResource("1_h2yge")
+bpm = null
+hit_window = null
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=556703167]
+position = Vector2(-46, -23)
+
+[node name="Music" type="AudioStreamPlayer" parent="." unique_id=1471632758]
+stream = ExtResource("2_1bvp3")
+
+[node name="Timer" type="Timer" parent="." unique_id=876318421]
+
+[node name="Label" type="Label" parent="." unique_id=413194946]
+offset_left = -46.0
+offset_top = -79.0
+offset_right = 46.0
+offset_bottom = -56.0
+text = "Placeholder"
+
+[node name="AudioWave" type="ColorRect" parent="." unique_id=1650170669]
+material = ExtResource("3_h2yge")
+offset_left = -925.0
+offset_top = 101.0
+offset_right = 735.0
+offset_bottom = 298.0
+color = Color(0, 0.6978157, 0.61314946, 1)
+
+[node name="CircleWave" type="ColorRect" parent="." unique_id=878434142]
+material = ExtResource("4_1bvp3")
+offset_left = -53.0
+offset_top = -53.0
+offset_right = 53.0
+offset_bottom = 53.0
